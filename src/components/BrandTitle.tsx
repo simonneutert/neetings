@@ -30,7 +30,7 @@ export const BrandTitle: FunctionalComponent = () => {
             position: "relative",
           }}
         >
-          neetings *
+          neetings
         </span>
         <span
           style={{
