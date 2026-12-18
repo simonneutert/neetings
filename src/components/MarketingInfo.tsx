@@ -73,6 +73,19 @@ export const MarketingInfo: FunctionalComponent<MarketingInfoProps> = ({
             </a>
           </>
         )}
+        {variant === "footer" && (
+          <>
+            {" • "}
+            <a
+              style={linkStyle}
+              href="https://github.com/simonneutert/neetings"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {t("navigation.github")}
+            </a>
+          </>
+        )}
       </div>
     </div>
   );
